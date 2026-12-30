@@ -140,13 +140,12 @@ def render_markdown(
 
     if not has_changelog:
         lines.append("_No commits recorded in this period._\n")
-        if authors:
+    if authors:
         lines.append("## Contributors")
         for author, count in sorted(authors.items(), key=lambda x: (-x[1], x[0])):
             noun = "commit" if count == 1 else "commits"
             lines.append(f"- {author}: {count} {noun}")
         lines.append("")
-
     return "\n".join(lines)
 
 
@@ -209,7 +208,7 @@ def send_email_report(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=doc)
+    parser = argparse.ArgumentParser(__doc__)
     parser.add_argument("--repo", type=Path, default=Path("."), help="Path to git repo")
     parser.add_argument("--days", type=int, default=7, help="Lookback window in days")
     parser.add_argument("--out-dir", type=Path, default=Path("reports"), help="Output folder")
