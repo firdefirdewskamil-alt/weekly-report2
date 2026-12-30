@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate a recurring weekly report & changelog from Git history."""
 
-from future import annotations
+from __future__ import annotations
 
 import argparse
 import datetime as dt
@@ -140,7 +140,7 @@ def render_markdown(
 
     if not has_changelog:
         lines.append("_No commits recorded in this period._\n")
-[12/29/2026 8:50 PM] Abla: if authors:
+        if authors:
         lines.append("## Contributors")
         for author, count in sorted(authors.items(), key=lambda x: (-x[1], x[0])):
             noun = "commit" if count == 1 else "commits"
