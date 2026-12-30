@@ -1,0 +1,4 @@
+title,category,owner,date,status
+Add user login UI,Features,FIRDI,2026-12-22,done
+Fix CSV date parsing,Fixes,FIRDI,2026-12-23,done
+Update README docs,Other,FIRDI,2026-12-24,in-progressgit -Z
