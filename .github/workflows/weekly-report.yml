@@ -2,7 +2,7 @@ name: Weekly Report & Changelog
 
 on:
   schedule:
-    - cron: "0 6 * * 1" # Every Monday 06:00 UTC (9:00 AM EAT)
+    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
